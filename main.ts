@@ -63,7 +63,7 @@ if (response === "a") {
 } else if (response === "g") {
   firstnumber = Number(prompt("What is your number:"));
   secondnumber = Number(prompt("What is your exponent"));
-  answer1 = firstnumber ^ secondnumber
+  answer1 = firstnumber ** secondnumber
   console.log(`Your answer is: ${answer1}`)
   //square root
 } else if (response === "h") {
